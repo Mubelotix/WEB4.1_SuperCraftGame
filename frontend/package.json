@@ -1,5 +1,5 @@
 {
-  "name": "untitled1",
+  "name": "super-craft-game",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -9,15 +9,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "animate.css": "^4.1.1",
-    "axios": "^1.7.8",
-    "element-plus": "^2.9.0",
-    "vue": "^3.5.12",
-    "vue-router": "^4.4.5"
+    "@wllama/wllama": "4.0.0",
+    "vue": "^3.5.12"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.1.4",
-    "vite": "^5.4.10",
-    "vite-plugin-vue-devtools": "^7.5.4"
+    "@vitejs/plugin-vue": "^5.2.4",
+    "vite": "^6.4.6"
   }
 }
